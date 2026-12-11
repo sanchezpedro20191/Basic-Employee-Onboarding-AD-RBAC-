@@ -17,7 +17,7 @@ that she did not need.
 Fix applied: Moved user to correct Security Group and OU which is HR-OU and delted her from Operations-OU
 
 Verification: Verified user is in correct OU by looking at properties for 
-Jane Cooper and ensured she is in only HR OU and nothing else aswell as taking screenshot.
+Jane Cooper and ensured she is in only HR OU and nothing else, took screenshot to show proof.
 
 Date Resolved: 12/8/2026
 Resolved by: Pedro Sanchez
