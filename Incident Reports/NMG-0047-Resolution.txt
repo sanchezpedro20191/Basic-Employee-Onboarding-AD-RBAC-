@@ -1,0 +1,23 @@
+1. Janes user identity is in operations OU
+2. I found that Jane is in operations OU, but needs to be in HR OU. 
+Her roll is HR specialist.
+3. Jane cooper is currentyly a member of Operations OU. She should be in HR OU.
+
+This issue was caused do to Jane being added to the wrong OU, 
+hence giving her access to wrong platform.
+
+Ticket #: NMG-0047
+Affected user: Jane cooper (jcoooper@NMG.com)
+Issue reported: Unable to access HR shared resource. 
+Desktop policies and mapped drives differ from teammates.
+
+Root cause: User was in wrong OU giving user different access and policies 
+that she did not need.
+
+Fix applied: Moved user to correct Security Group and OU which is HR-OU and delted her from Operations-OU
+
+Verification: Verified user is in correct OU by looking at properties for 
+Jane Cooper and ensured she is in only HR OU and nothing else aswell as taking screenshot.
+
+Date Resolved: 12/8/2026
+Resolved by: Pedro Sanchez
