@@ -5,7 +5,7 @@
 NorthStar medical group is a fictional, fast growing healthcare company. A former MSP had a lack of structure and organization while working for the company. Some of the problems created by the MSP are as follows: problem one missing OUs, problem two unconfigured security groups, problem three manual processes, and problem four lack of role-based access control. This created an active directory that was misconfigured creating broken access control as well as risks for HIPAA audit violations.
 
 ## Solution Overview
-Reconfiguring NorthStar's active directory was a challenge but here is what I built. I began by starting with fresh and clean domain with windows server 2022. After installation of the server creating organizational units (OUs) and security groups for those (OUs) was critical to ensure role-based access control (RBAC) was being enforced. User provisioning was secured by standardizing a naming convention.
+The solution was to build out a basic employee onboarding pipeline in active directory. Reconfiguring NorthStar's active directory was a challenge but here is what I built. I began by starting with fresh and clean domain with windows server 2022. After installation of the server creating organizational units (OUs) and security groups based on job roles was critical to ensure role-based access control (RBAC) was being enforced. User provisioning was secured by standardizing a naming convention. I also simulated a mock ticket where a user was provisioned the incorrect level of access.
 
 ## Video Walkthrough
 [Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
@@ -27,8 +27,6 @@ Reconfiguring NorthStar's active directory was a challenge but here is what I bu
 
 ## Key Accomplishments
 * Built NMG.com domain from scratch
-* [Add your second key accomplishment here]
-* [Add your third key accomplishment here]
-
-
+* Solved a mock ticket where a user was given incorrect access
+* I fully documented my steps from end-to-end
 
