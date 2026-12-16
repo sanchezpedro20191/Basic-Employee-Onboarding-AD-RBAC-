@@ -29,4 +29,7 @@ The solution was to build out a basic employee onboarding pipeline in active dir
 * Built NMG.com domain from scratch
 * Solved a mock ticket where a user was given incorrect access
 * I fully documented my steps from end-to-end
+* Implemented RBAC with security groups mapped to each department
+* Provisioned 15 user accounts with consistent naming conventions and attribute standards
+
 
