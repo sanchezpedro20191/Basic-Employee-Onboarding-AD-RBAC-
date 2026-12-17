@@ -3,7 +3,7 @@
 * Jira Ticket - NMG-0047
 * Description - User access issue: Jane Cooper hired on as HR payroll specialist
 * Jane Cooper had different policies, drives, and restrictions.
-* After investigating ticket, I investigated and identified that the user account sat in the wrong Organizational Unit (OU), and moved the account to the correct department OU to restore proper permissions.
+* After investigating ticket, I identified that the user account sat in the wrong Organizational Unit (OU), and moved the account to the correct department OU to restore proper permissions.
   
 ## Problem Statement
 NorthStar medical group is a fictional, fast growing healthcare company. A former MSP had a lack of structure and organization while working for the company. Some of the problems created by the MSP are as follows: problem one missing OUs, problem two unconfigured security groups, problem three manual processes, and problem four lack of role-based access control. This created an active directory that was misconfigured creating broken access control as well as risks for HIPAA audit violations.
