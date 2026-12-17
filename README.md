@@ -1,8 +1,7 @@
 
 # Basic Employee Onboarding (AD)(RBAC)
 * Jira Ticket - NMG-0047
-* Description - User access issue: Jane Cooper hired on as HR payroll specialist
-* Jane Cooper had different policies, drives, and restrictions.
+* Incident - User access issue: Jane Cooper hired on as HR payroll specialist
 * Jane Cooper joined the company as an HR Payroll Specialist and received incorrect Group Policies, mapped drives, and access restrictions. After investigating the ticket, I discovered that her user account resided in the wrong Organizational Unit (OU). I moved the account to the HR department OU to apply the proper Group Policy Objects (GPOs) and restore her expected access.
   
 ## Problem Statement
